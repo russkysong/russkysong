@@ -10,8 +10,8 @@ Offline. Private. Open source.
   <img alt="Local Translation Workflow: 1. Blackbar (Redact), 2. Two Column (Draft), 3. Translation for Translator (Review), with 4. SourceLens (Reference) feeding into Review" src="assets/workflow-light.svg" width="880">
 </picture>
 
-1. [**Blackbar**](https://github.com/russkysong/black-bar) — Redact sensitive text locally.
-2. [**Two Column**](https://github.com/russkysong/two-column) — Draft side by side in two columns.
+1. [**Blackbar**](https://github.com/russkysong/blackbar) — Redact sensitive text locally.
+2. [**Two Column**](https://github.com/russkysong/twocolumn) — Draft side by side in two columns.
 3. **Translation for Translator** *(upcoming)* — Catch meaning drift inside your draft.
 4. **SourceLens** *(upcoming)* — See what a word actually carries, backed by primary sources.
 
