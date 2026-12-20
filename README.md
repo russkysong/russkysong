@@ -1,8 +1,8 @@
-Hi, I'm russkysong. I make small, quiet tools that run on your own machine and keep your documents private. They're open, so anyone who works the same way can read the code and use them.
+Hi, I'm russkysong. I make small, quiet tools for documents, translation, and research. They're open, so anyone who works the same way can read the code and use them.
 
 ### Local Translation Workflow
 
-Offline. Private. Open source.
+Private. Open source.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
@@ -10,14 +10,14 @@ Offline. Private. Open source.
   <img alt="Local Translation Workflow: 1. Blackbar (Redact), 2. Two Column (Draft), 3. Translation for Translator (Review), with 4. SourceLens (Reference) feeding into Review" src="assets/workflow-light.svg" width="880">
 </picture>
 
-1. [**Blackbar**](https://github.com/russkysong/blackbar) — Redact sensitive text locally.
-2. [**Two Column**](https://github.com/russkysong/twocolumn) — Draft side by side in two columns.
-3. **Translation for Translator** *(upcoming)* — Catch meaning drift inside your draft.
-4. **SourceLens** *(upcoming)* — See what a word actually carries, backed by primary sources.
+1. [Blackbar](https://github.com/russkysong/blackbar): redact sensitive text locally.
+2. [Two Column](https://github.com/russkysong/twocolumn): draft side by side in two columns.
+3. Translation for Translator *(upcoming)*: catch meaning drift inside your draft.
+4. SourceLens *(upcoming)*: see what a word actually carries, backed by primary sources.
 
 <img src="assets/workflow-preview.png" alt="Blackbar redacting a sample agreement, beside Two Column comparing a Korean original with its English draft" width="100%">
 
-*Runs on your machine. Nothing uploaded.*
+*Blackbar and Kotodana run entirely on your own computer. Two Column's hosted app sends text to Cloudflare Workers AI to translate it and does not store it; its local mode keeps everything on your machine.*
 
 ---
 
@@ -36,6 +36,4 @@ Offline. Private. Open source.
 
 ---
 
-[russkysong.com](https://russkysong.com) · [Codeberg](https://codeberg.org/russkysong)
-
-*Active development happens on Codeberg. GitHub mirrors the public releases.*
+[russkysong.com](https://russkysong.com)
