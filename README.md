@@ -7,15 +7,15 @@ Offline. Private. Open source.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/workflow-light.svg">
-  <img alt="Local Translation Workflow: 1. Blackbar (Redact), 2. Two-Column (Draft), 3. Translation for Translator (Review), with 4. SourceLens (Reference) feeding into Review" src="assets/workflow-light.svg" width="880">
+  <img alt="Local Translation Workflow: 1. Blackbar (Redact), 2. Two Column (Draft), 3. Translation for Translator (Review), with 4. SourceLens (Reference) feeding into Review" src="assets/workflow-light.svg" width="880">
 </picture>
 
 1. [**Blackbar**](https://github.com/russkysong/black-bar) — Redact sensitive text locally.
-2. [**Two-Column**](https://github.com/russkysong/two-column) — Draft side by side in two columns.
+2. [**Two Column**](https://github.com/russkysong/two-column) — Draft side by side in two columns.
 3. **Translation for Translator** *(upcoming)* — Catch meaning drift inside your draft.
 4. **SourceLens** *(upcoming)* — See what a word actually carries, backed by primary sources.
 
-<img src="assets/workflow-preview.png" alt="Blackbar redacting a sample agreement, beside Two-Column comparing a Korean original with its English draft" width="100%">
+<img src="assets/workflow-preview.png" alt="Blackbar redacting a sample agreement, beside Two Column comparing a Korean original with its English draft" width="100%">
 
 *Runs on your machine. Nothing uploaded.*
 
