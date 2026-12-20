@@ -25,11 +25,11 @@ Offline. Private. Open source.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/russkysong/PolicyEcho"><img src="assets/policyecho.png" alt="PolicyEcho home page"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/russkysong/policyecho"><img src="assets/policyecho.png" alt="PolicyEcho home page"></a></td>
     <td width="50%" valign="top"><a href="https://github.com/russkysong/kotodana"><img src="assets/kotodana.png" alt="Kotodana shelf of Japanese books"></a></td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/russkysong/PolicyEcho"><b>PolicyEcho</b></a><br>Traces how global governance agendas show up in Korean law, agencies, and courts.</td>
+    <td valign="top"><a href="https://github.com/russkysong/policyecho"><b>PolicyEcho</b></a><br>Traces how global governance agendas show up in Korean law, agencies, and courts.</td>
     <td valign="top"><a href="https://github.com/russkysong/kotodana"><b>Kotodana</b></a><br>A Japanese study reader you run on your own computer.</td>
   </tr>
 </table>
