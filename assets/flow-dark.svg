@@ -1,30 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="122" viewBox="0 0 400 122" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
-<title id="t">Redact, draft, review</title>
-<desc id="d">1 Redact, on your computer. 2 Draft, on Cloudflare by default. 3 Review, upcoming. 4 Reference, upcoming, feeds into review.</desc>
-<circle cx="50" cy="14" r="12" fill="#f0f6fc"/>
-<text x="50" y="19" font-size="14.5" fill="#0d1117" font-weight="600" text-anchor="middle">1</text>
-<text x="50" y="48" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="middle">Redact</text>
-<circle cx="150" cy="14" r="12" fill="#f0f6fc"/>
-<text x="150" y="19" font-size="14.5" fill="#0d1117" font-weight="600" text-anchor="middle">2</text>
-<text x="150" y="48" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="middle">Draft</text>
-<circle cx="250" cy="14" r="12" fill="#0d1117" stroke="#9198a1" stroke-width="1.5" stroke-dasharray="3 2.5"/>
-<text x="250" y="19" font-size="14.5" fill="#f0f6fc" font-weight="600" text-anchor="middle">3</text>
-<text x="250" y="48" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="middle">Review</text>
-<circle cx="350" cy="14" r="12" fill="#0d1117" stroke="#9198a1" stroke-width="1.5" stroke-dasharray="3 2.5"/>
-<text x="350" y="19" font-size="14.5" fill="#f0f6fc" font-weight="600" text-anchor="middle">4</text>
-<text x="350" y="48" font-size="16" fill="#f0f6fc" font-weight="600" text-anchor="middle">Reference</text>
-<path d="M70 14H129" fill="none" stroke="#656c76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M123 8l6 6l-6 6" fill="none" stroke="#656c76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M170 14H229" fill="none" stroke="#656c76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M223 8l6 6l-6 6" fill="none" stroke="#656c76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M330 14H271" fill="none" stroke="#656c76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M277 8l-6 6l6 6" fill="none" stroke="#656c76" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M43 65h14v9h-14z M40 77h20" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="50" y="97" font-size="14.5" fill="#9198a1" text-anchor="middle">Your</text>
-<text x="50" y="115" font-size="14.5" fill="#9198a1" text-anchor="middle">computer</text>
-<path d="M144 75h10a4 4 0 0 0 .6-7.95a5.6 5.6 0 0 0-10.7-1.2A4.4 4.4 0 0 0 144 75z" fill="none" stroke="#4493f8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="150" y="97" font-size="14.5" fill="#4493f8" font-weight="500" text-anchor="middle">Cloudflare</text>
-<text x="150" y="115" font-size="14.5" fill="#4493f8" font-weight="500" text-anchor="middle">by default</text>
-<text x="250" y="76" font-size="14.5" fill="#9198a1" text-anchor="middle">Upcoming</text>
-<text x="350" y="76" font-size="14.5" fill="#9198a1" text-anchor="middle">Upcoming</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="176" viewBox="0 0 800 176" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Local Translation Workflow</title>
+<desc id="d">1 Redact: a page with words covered. 2 Draft: two columns side by side. 3 Review, upcoming: a mismatched line marked in both columns. 4 Reference, upcoming: a word with its history, feeding back into review.</desc>
+<path d="M1 1H175V38.0L189 52.0L175 66.0V103H1Z" fill="none" stroke="#f0f6fc" stroke-width="1.75" stroke-linejoin="round"/>
+<rect x="24.7" y="18.9" width="126.7" height="3.2" fill="#4b535d"/>
+<rect x="24.7" y="31.5" width="119.1" height="3.2" fill="#4b535d"/>
+<rect x="24.7" y="44.1" width="124.1" height="3.2" fill="#4b535d"/>
+<rect x="24.7" y="56.7" width="114.0" height="3.2" fill="#4b535d"/>
+<rect x="24.7" y="69.3" width="126.7" height="3.2" fill="#4b535d"/>
+<rect x="24.7" y="81.9" width="69.7" height="3.2" fill="#4b535d"/>
+<rect x="55.8" y="15.0" width="37.0" height="11.0" fill="#f0f6fc"/>
+<rect x="24.7" y="40.2" width="54.6" height="11.0" fill="#f0f6fc"/>
+<rect x="100.7" y="65.4" width="42.9" height="11.0" fill="#f0f6fc"/>
+<text x="0" y="138" font-size="25" font-weight="600" fill="#f0f6fc">1 Redact</text>
+<path d="M209 1H383V38.0L397 52.0L383 66.0V103H209V66.0L223 52.0L209 38.0Z" fill="none" stroke="#f0f6fc" stroke-width="1.75" stroke-linejoin="round"/>
+<rect x="232.7" y="18.9" width="54.6" height="3.2" fill="#4b535d"/>
+<rect x="232.7" y="31.5" width="50.2" height="3.2" fill="#4b535d"/>
+<rect x="232.7" y="44.1" width="54.6" height="3.2" fill="#4b535d"/>
+<rect x="232.7" y="56.7" width="48.0" height="3.2" fill="#4b535d"/>
+<rect x="232.7" y="69.3" width="52.4" height="3.2" fill="#4b535d"/>
+<rect x="232.7" y="81.9" width="27.3" height="3.2" fill="#4b535d"/>
+<rect x="304.8" y="18.9" width="51.3" height="3.2" fill="#f0f6fc"/>
+<rect x="304.8" y="31.5" width="54.6" height="3.2" fill="#f0f6fc"/>
+<rect x="304.8" y="44.1" width="46.9" height="3.2" fill="#f0f6fc"/>
+<rect x="304.8" y="56.7" width="54.6" height="3.2" fill="#f0f6fc"/>
+<rect x="304.8" y="69.3" width="49.1" height="3.2" fill="#f0f6fc"/>
+<rect x="304.8" y="81.9" width="33.8" height="3.2" fill="#f0f6fc"/>
+<rect x="296.0" y="12.6" width="1.0" height="78.8" fill="#4b535d"/>
+<text x="208" y="138" font-size="25" font-weight="600" fill="#f0f6fc">2 Draft</text>
+<path d="M417 1H591V38.0L577 52.0L591 66.0V103H417V66.0L431 52.0L417 38.0Z" fill="none" stroke="#9198a1" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<rect x="440.7" y="18.9" width="54.6" height="3.2" fill="#4b535d"/>
+<rect x="440.7" y="31.5" width="50.2" height="3.2" fill="#4b535d"/>
+<rect x="440.7" y="44.1" width="54.6" height="3.2" fill="#4b535d"/>
+<rect x="440.7" y="56.7" width="48.0" height="3.2" fill="#4b535d"/>
+<rect x="440.7" y="69.3" width="52.4" height="3.2" fill="#4b535d"/>
+<rect x="440.7" y="81.9" width="27.3" height="3.2" fill="#4b535d"/>
+<rect x="512.8" y="18.9" width="51.3" height="3.2" fill="#4b535d"/>
+<rect x="512.8" y="31.5" width="54.6" height="3.2" fill="#4b535d"/>
+<rect x="512.8" y="44.1" width="46.9" height="3.2" fill="#4b535d"/>
+<rect x="512.8" y="56.7" width="54.6" height="3.2" fill="#4b535d"/>
+<rect x="512.8" y="69.3" width="49.1" height="3.2" fill="#4b535d"/>
+<rect x="512.8" y="81.9" width="33.8" height="3.2" fill="#4b535d"/>
+<rect x="440.7" y="44.1" width="54.6" height="3.2" fill="#f0f6fc"/>
+<rect x="512.8" y="56.7" width="54.6" height="3.2" fill="#f0f6fc"/>
+<rect x="436.8" y="37.8" width="62.4" height="15.8" fill="none" stroke="#f0f6fc" stroke-width="1.5"/>
+<rect x="508.9" y="50.4" width="62.4" height="15.8" fill="none" stroke="#f0f6fc" stroke-width="1.5"/>
+<text x="416" y="138" font-size="25" font-weight="600" fill="#f0f6fc">3 Review</text>
+<text x="416" y="168" font-size="22" fill="#9198a1">Upcoming</text>
+<path d="M625 1H799V103H625V66.0L611 52.0L625 38.0Z" fill="none" stroke="#9198a1" stroke-width="1.75" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<rect x="648.7" y="17.3" width="44.8" height="11.0" fill="#f0f6fc"/>
+<rect x="650.9" y="36.2" width="1.2" height="52.0" fill="#4b535d"/>
+<rect x="648.7" y="41.0" width="4.9" height="3.2" fill="#f0f6fc"/>
+<rect x="659.4" y="41.0" width="116.0" height="3.2" fill="#4b535d"/>
+<rect x="648.7" y="55.2" width="4.9" height="3.2" fill="#f0f6fc"/>
+<rect x="659.4" y="55.2" width="100.4" height="3.2" fill="#4b535d"/>
+<rect x="648.7" y="69.3" width="4.9" height="3.2" fill="#f0f6fc"/>
+<rect x="659.4" y="69.3" width="108.2" height="3.2" fill="#4b535d"/>
+<rect x="648.7" y="83.5" width="4.9" height="3.2" fill="#f0f6fc"/>
+<rect x="659.4" y="83.5" width="73.1" height="3.2" fill="#4b535d"/>
+<text x="624" y="138" font-size="25" font-weight="600" fill="#f0f6fc">4 Reference</text>
+<text x="624" y="168" font-size="22" fill="#9198a1">Upcoming</text>
 </svg>
