@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="122" viewBox="0 0 400 122" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif">
+<title id="t">Redact, draft, review</title>
+<desc id="d">1 Redact, on your computer. 2 Draft, on Cloudflare by default. 3 Review, upcoming. 4 Reference, upcoming, feeds into review.</desc>
+<circle cx="50" cy="14" r="12" fill="#1f2328"/>
+<text x="50" y="19" font-size="14.5" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<text x="50" y="48" font-size="16" fill="#1f2328" font-weight="600" text-anchor="middle">Redact</text>
+<circle cx="150" cy="14" r="12" fill="#1f2328"/>
+<text x="150" y="19" font-size="14.5" fill="#ffffff" font-weight="600" text-anchor="middle">2</text>
+<text x="150" y="48" font-size="16" fill="#1f2328" font-weight="600" text-anchor="middle">Draft</text>
+<circle cx="250" cy="14" r="12" fill="#ffffff" stroke="#59636e" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+<text x="250" y="19" font-size="14.5" fill="#1f2328" font-weight="600" text-anchor="middle">3</text>
+<text x="250" y="48" font-size="16" fill="#1f2328" font-weight="600" text-anchor="middle">Review</text>
+<circle cx="350" cy="14" r="12" fill="#ffffff" stroke="#59636e" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+<text x="350" y="19" font-size="14.5" fill="#1f2328" font-weight="600" text-anchor="middle">4</text>
+<text x="350" y="48" font-size="16" fill="#1f2328" font-weight="600" text-anchor="middle">Reference</text>
+<path d="M70 14H129" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M123 8l6 6l-6 6" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 14H229" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223 8l6 6l-6 6" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330 14H271" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M277 8l-6 6l6 6" fill="none" stroke="#818b98" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 65h14v9h-14z M40 77h20" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="97" font-size="14.5" fill="#59636e" text-anchor="middle">Your</text>
+<text x="50" y="115" font-size="14.5" fill="#59636e" text-anchor="middle">computer</text>
+<path d="M144 75h10a4 4 0 0 0 .6-7.95a5.6 5.6 0 0 0-10.7-1.2A4.4 4.4 0 0 0 144 75z" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="97" font-size="14.5" fill="#0969da" font-weight="500" text-anchor="middle">Cloudflare</text>
+<text x="150" y="115" font-size="14.5" fill="#0969da" font-weight="500" text-anchor="middle">by default</text>
+<text x="250" y="76" font-size="14.5" fill="#59636e" text-anchor="middle">Upcoming</text>
+<text x="350" y="76" font-size="14.5" fill="#59636e" text-anchor="middle">Upcoming</text>
+</svg>
